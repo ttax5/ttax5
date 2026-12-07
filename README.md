@@ -10,7 +10,6 @@
 
 Soy programador Full Stack en **PaxaPOS**, un sistema POS multicomercio. Trabajo de punta a punta: interfaces en SvelteKit y TypeScript, y servicios en Python que imprimen tickets y facturas en los locales de los clientes.
 
-Vengo del soporte técnico en una operación 24/7, así que programo pensando en qué pasa cuando algo falla: logs que sirven, tests y documentación para quien viene después.
 
 ## Stack
 
@@ -25,38 +24,10 @@ Vengo del soporte técnico en una operación 24/7, así que programo pensando en
 **Backend y datos**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Infraestructura y herramientas**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![IA aplicada](https://img.shields.io/badge/IA_aplicada_al_desarrollo-8b7bff?style=for-the-badge)
-
-## En qué trabajé
-
-La mayor parte de mi trabajo está en repositorios de la empresa o de clientes, así que no aparece en las estadísticas públicas de GitHub. Estos son mis commits por proyecto a octubre de 2026:
-
-| Proyecto | Qué es | Stack | Commits |
-| :-- | :-- | :-- | --: |
-| **[Manual de Usuario PaxaPOS](https://github.com/paxapos/documentation)** | Portal de documentación con búsqueda sin backend | SvelteKit, TypeScript | **267** |
-| **Academia** | Sistema de gestión académica | SvelteKit, Drizzle ORM, SQLite | **115** |
-| **Integración RAFAM → PaxaPOS** | Sincronización incremental desde Oracle, para Plus Abstracta | Python, SQLAlchemy | **109** |
-| **[Fiscalberry](https://github.com/paxapos/fiscalberry)** | Servidor de impresión fiscal open source (58 ★) | Python, RabbitMQ, MQTT | **67** |
-| **Fiscalberry Admin** | Panel de monitoreo en tiempo real | FastAPI, WebSockets | **29** |
-| **App de fichaje** | Control de asistencia de empleados | Stencil.js, Capacitor | **15** |
-| | | **Total** | **602** |
-
-Proyecto personal: **[Turnero API](https://github.com/ttax5/turnero-nodejs)**, una API REST de turnos con Node.js, Express y MongoDB.
 
 ## Contacto
 
